@@ -1,3 +1,9 @@
+## 0.1.2 (2026-12-09)
+
+### Bug Fixes
+
+-  Pin gradle 9.7.1 and disable renovate auto-upgrade ([2b0a0](https://github.com/Forsakringskassan/rimfrost-regel-kommunicering-openapi/commit/2b0a036ffc15a16) Lars Persson)  
+
 ## 0.1.0 (2026-11-03)
 
 ### Features
