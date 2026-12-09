@@ -35,6 +35,8 @@ project("rimfrost-regel-kommunicering-openapi-spec",{
 project("rimfrost-regel-kommunicering-openapi-jaxrs-spec",{
 	fkOpenApi {
 		generatorName.set("jaxrs-spec")
+        // Disable generation of RestApplication that otherwise gets picked up by Quarkus indexing
+        additionalProperties.insert("generateRootResources", "false")
 	}
 
 	dependencies {
